@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "gnss_data.h": "c",
+        "lcd_ui.h": "c",
+        "st7735.h": "c",
+        "b_gpio.h": "c",
+        "m_util.h": "c",
+        "param_store.h": "c"
+    }
+}

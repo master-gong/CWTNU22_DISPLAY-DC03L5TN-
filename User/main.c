@@ -62,6 +62,7 @@ extern volatile uint8_t countMs;
 
 uint8_t flashCount;
 uint8_t iconFlashFlag; //图标闪烁显示标志
+uint8_t backlight_brightness; //背光亮度
 
 static uint16_t ipDispCount; //IP地址显示计数
 // extern bool area3_clear_flag; //区域3清空标志
@@ -99,7 +100,8 @@ extern void display_refresh(const AppTheme* color);
 //按键处理
 extern void b_key_process(void);
 //获取按键状态
-extern uint8_t b_get_key_value(void);
+extern uint8_t b_get_key1_value(void);
+extern uint8_t b_get_key2_value(void);
 
 //变量初始化
 extern void gnss_data_init(void);
@@ -167,15 +169,31 @@ static void key_info_handle(void)
 {
     b_key_process(); //按键处理key_
 
-    uint8_t key_value = b_get_key_value();
-    if(key_value == 1){
+    uint8_t key1_value = b_get_key1_value();
+    uint8_t key2_value = b_get_key2_value();
+
+
+    if(key1_value == 1){
+        // 循环调节亮度，步进20%
+        backlight_brightness += 20;
+        if(backlight_brightness == 102){
+            backlight_brightness = 100; 
+        }else if(backlight_brightness > 102){
+            backlight_brightness = 2; 
+        }
+        backlight_set_percent(backlight_brightness);
+    }
+    
+    if(key2_value == 1){
         ipDispCount = 3*100; //3秒后切回
-    }else if(key_value == 2){
-        dispTheme ++;
-        is_bg_refresh = 1;
+        
+    }else if(key2_value == 2){
+        // 循环切换主题
+        dispTheme++;
         if(dispTheme >= 8){
             dispTheme = 0;
         }
+        is_bg_refresh = 1;
         set_save_delay();
     }
     
@@ -341,6 +359,44 @@ static void data_save_handle(void)
 }
 
 
+/*!
+    \brief      初始化自由看门狗 (FWDGT)，超时时间约 512ms
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void fwdgt_init(void)
+{
+    /* GD32E23x FWDGT 使用 IRC40K (~40kHz)
+       配置：256分频，Reload=2047
+       超时时间 = (256 / 40000) * 2048 = 512ms */
+
+#if defined(FWDGT_CFG_DEBUG_ENABLE)
+    /* 如果你在调试时希望看门狗不复位系统（比如SWD冻结时不复位），可以启用调试冻结 */
+    dbg_periph_disable(DBG_FWDGT_HOLD);
+#else
+    /* 正常运行时启用看门狗，调试时可冻结（根据需要选择） */
+    dbg_periph_enable(DBG_FWDGT_HOLD);  // 调试时暂停FWDGT计数（推荐）
+#endif
+
+    /* 配置看门狗：512ms 超时 */
+    fwdgt_config(0x7FF, FWDGT_PSC_DIV16);
+
+    /* 启用看门狗 */
+    fwdgt_enable();
+}
+
+/*!
+    \brief      喂狗函数（刷新看门狗计数器）
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void fwdgt_feed(void)
+{
+    fwdgt_counter_reload();  // 写入重载密钥，刷新计数器
+}
+
 /*******************************************
 函数名称：cycle_delay
 功    能：10ms周期实现函数
@@ -361,6 +417,7 @@ int main(void)
     ipDispCount = 0;
     dispTheme = 0; //主题
     write_count = 0;//主题写入计数
+    backlight_brightness = 80; //初始亮度
     gnss_data_init();
 
 
@@ -395,6 +452,8 @@ int main(void)
     gnss_uart_init_all();
     gnss_uart_set_baudrate(115200, 1); // 切到115200并打开DMA
 
+    fwdgt_init();
+
     while(1) {
 
         cycle_delay(); //10ms周期处理
@@ -407,6 +466,9 @@ int main(void)
 
 
         data_save_handle();
+
+
+        fwdgt_feed();
         
 
         // SEGGER_RTT_printf(0, "2Ms:%d\r\n",countMs);

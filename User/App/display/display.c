@@ -204,6 +204,8 @@ static uint8_t last_area3_mode = 0xFF; //上次区域3显示模式
 static uint8_t last_alarm_count_disp_mode = 0xFF; 
 //闹钟倒计时记录值
 static uint8_t last_alarm_count_disp_value = 0xFF; 
+//闹钟时间记录值
+static uint8_t last_alarm_hour_bcd, last_alarm_min_bcd, last_alarm_sec_bcd; 
 
 //上一次的语言
 // uint8_t last_language = 0xFF; //上一次的语言
@@ -316,7 +318,7 @@ static void area2_date_disp_refresh(const AppTheme* color)
                 LCD_ShowNum16x24(x, y, tempData, color->date_text_color, color->bg_color );
                 x+=16;
             }else{ //不显示首位0
-                x=8; y=95;
+                x=8; y=77;
             }
             tempData =  now_time.time.month%16;
             LCD_ShowNum16x24(x, y, tempData, color->date_text_color, color->bg_color );
@@ -605,7 +607,7 @@ void DisplayIPAddress(uint16_t start_x, uint16_t start_y, uint8_t type, const Ap
 //闹钟信息显示
 static void alarm_info_disp_refresh(const AppTheme* color)
 {
-    uint8_t x, y, tempData;
+    uint8_t x, y, tempData1, tempData2;
     //1: ≥2天          In 3 days (17:00)
     //2: 1天～<2天     Tomorrow (17:00)
     //3: ≥2小时        In 5 hours (17:00)
@@ -618,21 +620,16 @@ static void alarm_info_disp_refresh(const AppTheme* color)
 
     uint32_t secs = now_alarm_info.ringing_countdown;  // 总剩余秒数
 
+    uint8_t days, hours, mins, sec;
+
     // if(now_state_info.play_status.is_playing){ //是否正在播放
     //     alarm_count_disp_mode = 7;      // Ringing now
     // }
-
-    uint16_t days  = secs / (3600*24);
-    uint16_t hours = (secs / 3600) % 24;
-    uint16_t mins  = (secs / 60) % 60;
-    uint16_t sec   = secs % 60;
-    // if(alarm_count_disp_mode == 0){
-        if (days >= 2) {
-            alarm_count_disp_mode = 1;      // In X days
-            alarm_count_disp_value = days;
-        }else if (days == 1) {
-            alarm_count_disp_mode = 2;      // Tomorrow
-        }else if (hours >= 2) {
+    if(secs < 24*3600){ //小于24小时
+        hours = (uint8_t)((secs / 3600) % 24);
+        mins  = (uint8_t)((secs / 60) % 60);
+        sec   = (uint8_t)(secs % 60);
+        if (hours >= 2) {
             alarm_count_disp_mode = 3;      // In X hours
             alarm_count_disp_value = hours;
         }else if (hours == 1) {
@@ -645,111 +642,146 @@ static void alarm_info_disp_refresh(const AppTheme* color)
             alarm_count_disp_mode = 6;      // In XX seconds
             alarm_count_disp_value = sec;  // 注意：这里是总剩余秒数！
         }
-    // }
+    }else{ //大于24小时
+        //闹钟时间
+        uint8_t alarm_hour = now_alarm_info.hour_bcd/16*10 + now_alarm_info.hour_bcd%16;
+        uint8_t alarm_min = now_alarm_info.minute_bcd/16*10 + now_alarm_info.minute_bcd%16;
+        uint8_t alarm_sec = now_alarm_info.second_bcd/16*10 + now_alarm_info.second_bcd%16;
+        uint32_t alarm_all_secs = (uint32_t)alarm_hour*3600 + (uint32_t)alarm_min*60 + alarm_sec;
+        //剩余的时间
+        uint32_t remain_secs = 0;
+        if(alarm_all_secs < 24*3600){
+            remain_secs = 24*3600 - alarm_all_secs;
+        }
+        secs += remain_secs;
+        days  = (uint8_t)(secs / (3600*24));
+        if (days > 1) {
+            alarm_count_disp_mode = 1;      // In X days
+            alarm_count_disp_value = days;
+        }else{
+            alarm_count_disp_mode = 2;      // Tomorrow
+            alarm_count_disp_value = days;
+        }
 
-    if(last_alarm_count_disp_mode != alarm_count_disp_mode){ //显示类型变了，要刷新显示
+    }
+    //显示类型变了，要刷新显示
+    if(last_alarm_count_disp_mode != alarm_count_disp_mode){
         last_alarm_count_disp_mode = alarm_count_disp_mode;
         last_alarm_count_disp_value = 0xFF;
+    }
+    //闹钟时间变了
+    if((last_alarm_hour_bcd != now_alarm_info.hour_bcd)||
+        (last_alarm_min_bcd != now_alarm_info.minute_bcd)||
+        (last_alarm_sec_bcd != now_alarm_info.second_bcd)){
+            // last_alarm_hour_bcd = now_alarm_info.hour_bcd;
+            // last_alarm_min_bcd = now_alarm_info.minute_bcd;
+            // last_alarm_sec_bcd = now_alarm_info.second_bcd;
+            last_alarm_count_disp_value = 0xFF;
     }
 
     if(last_alarm_count_disp_value != alarm_count_disp_value){
         last_alarm_count_disp_value = alarm_count_disp_value;
         x=12; y=109;
-        if(alarm_count_disp_mode == 1){ // In X days
+        if(alarm_count_disp_mode == 1){ // In X days =12+22+8+8+5+48= 103
             LCD_ShowString8x16(x, y, "In ", color->bottom_timer_color, color->bg_color);
             x+=24-2;
-            tempData = alarm_count_disp_value/10%10;
-            if(tempData>0){
-                LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData1 = alarm_count_disp_value/10%10;
+            if(tempData1>0){
+                LCD_ShowChar8x16(x, y, tempData1+'0', color->bottom_timer_color, color->bg_color );
                 x+=8;
             }
-            tempData = alarm_count_disp_value%10;
-            LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData2 = alarm_count_disp_value%10;
+            LCD_ShowChar8x16(x, y, tempData2+'0', color->bottom_timer_color, color->bg_color );
             x+=8;
             LCD_ShowChar8x16(x, y, ' ', color->bottom_timer_color, color->bg_color );
             x+=5;
             LCD_ShowString8x16(x, y, "days  ", color->bottom_timer_color, color->bg_color);
             x+=8*6;
-            if(tempData==0){
+            if(tempData1==0){
                 LCD_ShowChar8x16(x, y, ' ', color->bottom_timer_color, color->bg_color );
             }
 
-        }else if(alarm_count_disp_mode == 2){ //Tomorrow
+        }
+        else if(alarm_count_disp_mode == 2){ //Tomorrow =12+8*11=100
             LCD_ShowString8x16(x, y, "Tomorrow   ", color->bottom_timer_color, color->bg_color);
 
-        }else if(alarm_count_disp_mode == 3){ //In X hours
+        }
+        // else if((alarm_count_disp_mode == 2)|| //Tomorrow
+        else if (alarm_count_disp_mode == 3){ //In X hours =12+22+8+8+5+48= 103
             LCD_ShowString8x16(x, y, "In ", color->bottom_timer_color, color->bg_color);
             x+=24-2;
-            tempData = alarm_count_disp_value/10%10;
-            if(tempData>0){
-                LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData1 = alarm_count_disp_value/10%10;
+            if(tempData1>0){
+                LCD_ShowChar8x16(x, y, tempData1+'0', color->bottom_timer_color, color->bg_color );
                 x+=8;
             }
-            tempData = alarm_count_disp_value%10;
-            LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData2 = alarm_count_disp_value%10;
+            LCD_ShowChar8x16(x, y, tempData2+'0', color->bottom_timer_color, color->bg_color );
             x+=8;
             LCD_ShowChar8x16(x, y, ' ', color->bottom_timer_color, color->bg_color );
             x+=5;
             LCD_ShowString8x16(x, y, "hours ", color->bottom_timer_color, color->bg_color);
             x+=8*6;
-            if(tempData==0){
+            if(tempData1==0){
                 LCD_ShowChar8x16(x, y, ' ', color->bottom_timer_color, color->bg_color );
             }
 
-        }else if(alarm_count_disp_mode == 4){ //In 1h XXm
+        }else if(alarm_count_disp_mode == 4){ //In 1h XXm =12+46+8+8+24= 98
             LCD_ShowString8x16(x, y, "In 1h ", color->bottom_timer_color, color->bg_color);
             x+=8*6-2;
-            tempData = alarm_count_disp_value/10%10;
-            if(tempData>0){
-                LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData1 = alarm_count_disp_value/10%10;
+            if(tempData1>0){
+                LCD_ShowChar8x16(x, y, tempData1+'0', color->bottom_timer_color, color->bg_color );
                 x+=8;
             }
-            tempData = alarm_count_disp_value%10;
-            LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData2 = alarm_count_disp_value%10;
+            LCD_ShowChar8x16(x, y, tempData2+'0', color->bottom_timer_color, color->bg_color );
             x+=8;
-            LCD_ShowString8x16(x, y, "m ", color->bottom_timer_color, color->bg_color);
-            x+=8*2;
-            if(tempData==0){
+            LCD_ShowString8x16(x, y, "m  ", color->bottom_timer_color, color->bg_color);
+            x+=8*3;
+            if(tempData1==0){
                 LCD_ShowChar8x16(x, y, ' ', color->bottom_timer_color, color->bg_color);
             }
 
-        }else if(alarm_count_disp_mode == 5){ //In XX minutes
+        }else if(alarm_count_disp_mode == 5){ //In XX minutes 12+22+8+8+5+48= 103
             LCD_ShowString8x16(x, y, "In ", color->bottom_timer_color, color->bg_color);
             x+=24-2;
-            tempData = alarm_count_disp_value/10%10;
-            if(tempData>0){
-                LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData1 = alarm_count_disp_value/10%10;
+            if(tempData1>0){
+                LCD_ShowChar8x16(x, y, tempData1+'0', color->bottom_timer_color, color->bg_color );
                 x+=8;
             }
-            tempData = alarm_count_disp_value%10;
-            LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData2 = alarm_count_disp_value%10;
+            LCD_ShowChar8x16(x, y, tempData2+'0', color->bottom_timer_color, color->bg_color );
             x+=8;
             LCD_ShowChar8x16(x, y, ' ', color->bottom_timer_color, color->bg_color );
             x+=5;
-            LCD_ShowString8x16(x, y, "min  ", color->bottom_timer_color, color->bg_color); 
-            x+=8*5;
-            if(tempData==0){
+            LCD_ShowString8x16(x, y, "min   ", color->bottom_timer_color, color->bg_color); 
+            x+=8*6;
+            if(tempData1==0){
                 LCD_ShowChar8x16(x, y, ' ', color->bottom_timer_color, color->bg_color);
             }
 
-        }else if(alarm_count_disp_mode == 6){ //In XX seconds
+        }else if(alarm_count_disp_mode == 6){ //In XX seconds =12+22+8+8+5+48= 103
             LCD_ShowString8x16(x, y, "In ", color->bottom_timer_color, color->bg_color);
             x+=24-2;
-            tempData = alarm_count_disp_value/10%10;
-            if(tempData>0){
-                LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData1 = alarm_count_disp_value/10%10;
+            if(tempData1>0){
+                LCD_ShowChar8x16(x, y, tempData1+'0', color->bottom_timer_color, color->bg_color );
                 x+=8;
             }
-            tempData = alarm_count_disp_value%10;
-            LCD_ShowChar8x16(x, y, tempData+'0', color->bottom_timer_color, color->bg_color );
+            tempData2 = alarm_count_disp_value%10;
+            LCD_ShowChar8x16(x, y, tempData2+'0', color->bottom_timer_color, color->bg_color );
             x+=8;
             LCD_ShowChar8x16(x, y, ' ', color->bottom_timer_color, color->bg_color );
             x+=5;
-            LCD_ShowString8x16(x, y, "sec  ", color->bottom_timer_color, color->bg_color );
-            x+=8*5;
-            if(tempData==0){
+            LCD_ShowString8x16(x, y, "sec   ", color->bottom_timer_color, color->bg_color );
+            x+=8*6;
+            if(tempData1==0){
                 LCD_ShowChar8x16(x, y, ' ', color->bottom_timer_color, color->bg_color);
             }
+        }else{ //=12+8*11=100
+            LCD_ShowString8x16(x, y, "N/A        ", color->bottom_timer_color, color->bg_color);
         }
         // else if(alarm_count_disp_mode == 7){ //Ringing now
         //     ST7735_FillRect(0, 109, 159, 18, color->bg_color); //清空区域3
@@ -757,40 +789,46 @@ static void alarm_info_disp_refresh(const AppTheme* color)
         //     return;
         // }   
             
-        x=100;
-        y -= 1;
-        LCD_ShowNum8x16min(x, y, 13, color->bottom_alarm_color, color->bg_color); //(
-        x+=5;
-        tempData = now_alarm_info.hour_bcd/16;
-        LCD_ShowNum8x16min(x, y, tempData, color->bottom_alarm_color, color->bg_color );
-        x+=6;
-        tempData = now_alarm_info.hour_bcd%16;
-        LCD_ShowNum8x16min(x, y, tempData, color->bottom_alarm_color, color->bg_color );
-        x+=6;
-        LCD_ShowNum8x16min(x, y, 12, color->bottom_alarm_color, color->bg_color); //:
-        x+=4;
-        tempData = now_alarm_info.minute_bcd/16;
-        LCD_ShowNum8x16min(x, y, tempData, color->bottom_alarm_color, color->bg_color );
-        x+=6;
-        tempData = now_alarm_info.minute_bcd%16;
-        LCD_ShowNum8x16min(x, y, tempData, color->bottom_alarm_color, color->bg_color );
-        x+=6;
-        LCD_ShowNum8x16min(x, y, 12, color->bottom_alarm_color, color->bg_color); //:
-        x+=4;
-        tempData = now_alarm_info.second_bcd/16;
-        LCD_ShowNum8x16min(x, y, tempData, color->bottom_alarm_color, color->bg_color );
-        x+=6;
-        tempData = now_alarm_info.second_bcd%16;
-        LCD_ShowNum8x16min(x, y, tempData, color->bottom_alarm_color, color->bg_color );
-        x+=6;
-        LCD_ShowNum8x16min(x, y, 14, color->bottom_alarm_color, color->bg_color); //)
+        //闹钟时间变了
+        if((last_alarm_hour_bcd != now_alarm_info.hour_bcd)||
+            (last_alarm_min_bcd != now_alarm_info.minute_bcd)||
+            (last_alarm_sec_bcd != now_alarm_info.second_bcd)){
+            
+            last_alarm_hour_bcd = now_alarm_info.hour_bcd;
+            last_alarm_min_bcd = now_alarm_info.minute_bcd;
+            last_alarm_sec_bcd = now_alarm_info.second_bcd;
 
+            x=101;
+            y -= 1;
+            LCD_ShowNum8x16min(x, y, 13, color->bottom_alarm_color, color->bg_color); //(
+            x+=5;
+            tempData1 = now_alarm_info.hour_bcd/16;
+            LCD_ShowNum8x16min(x, y, tempData1, color->bottom_alarm_color, color->bg_color );
+            x+=6;
+            tempData1 = now_alarm_info.hour_bcd%16;
+            LCD_ShowNum8x16min(x, y, tempData1, color->bottom_alarm_color, color->bg_color );
+            x+=6;
+            LCD_ShowNum8x16min(x, y, 12, color->bottom_alarm_color, color->bg_color); //:
+            x+=4;
+            tempData1 = now_alarm_info.minute_bcd/16;
+            LCD_ShowNum8x16min(x, y, tempData1, color->bottom_alarm_color, color->bg_color );
+            x+=6;
+            tempData1 = now_alarm_info.minute_bcd%16;
+            LCD_ShowNum8x16min(x, y, tempData1, color->bottom_alarm_color, color->bg_color );
+            x+=6;
+            LCD_ShowNum8x16min(x, y, 12, color->bottom_alarm_color, color->bg_color); //:
+            x+=4;
+            tempData1 = now_alarm_info.second_bcd/16;
+            LCD_ShowNum8x16min(x, y, tempData1, color->bottom_alarm_color, color->bg_color );
+            x+=6;
+            tempData2 = now_alarm_info.second_bcd%16;
+            LCD_ShowNum8x16min(x, y, tempData2, color->bottom_alarm_color, color->bg_color );
+            x+=6;
+            LCD_ShowNum8x16min(x, y, 14, color->bottom_alarm_color, color->bg_color); //)   
+        }
     }
-
-
-
-
 }
+
 
 //区域3显示
 static void area3_disp_refresh(const AppTheme* color)
@@ -803,6 +841,9 @@ static void area3_disp_refresh(const AppTheme* color)
         ST7735_FillRect(0, 109, 159, 18, color->bg_color); //清空区域3
         last_alarm_count_disp_mode = 0xFF;
         last_alarm_count_disp_value = 0xFF;
+        last_alarm_hour_bcd = 0xFF;
+        last_alarm_min_bcd = 0xFF;
+        last_alarm_sec_bcd = 0xFF;
     }
 
     if(area3_disp_mode == 0){ //闹钟信息显示
@@ -898,8 +939,11 @@ static void time_disp_refresh(const AppTheme* color)
     if(dispReshow.time){
         dispReshow.time = 0;
         area2_time_disp_refresh(color);
+        
         area3_disp_refresh(color);
+
         area2_date_disp_refresh(color);
+        
     }
 }
 
@@ -1108,6 +1152,9 @@ void display_refresh(const AppTheme* color)
 
         last_alarm_count_disp_mode = 0xFF;
         last_alarm_count_disp_value = 0xFF;
+        last_alarm_hour_bcd = 0xFF;
+        last_alarm_min_bcd = 0xFF;
+        last_alarm_sec_bcd = 0xFF;
         return;
     }
 
@@ -1132,7 +1179,7 @@ void display_refresh(const AppTheme* color)
 void display_show_boot_logo(const AppTheme* color)
 {
     ST7735_Fill(color->bg_color);
-    BACKLIGHT_CTL_ON; //打开背光
+    backlight_set_percent(80); //打开背光
     //显示LOGO
     LCD_DrawMonochromeImage_V2(
                 10,             // x

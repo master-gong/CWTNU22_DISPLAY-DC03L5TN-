@@ -89,12 +89,12 @@ static void time_data_parse(const unsigned char *data)
 // } sys_info_frame_t;
 static void sys_info_parse(const unsigned char *data)
 {
-    SEGGER_RTT_printf(0, "\r\n\n");
-    for(uint16_t i=0; i<11; i++)
-    {
-        SEGGER_RTT_printf(0, "%02x ", data[i]);
-    }
-    SEGGER_RTT_printf(0, "\r\n");
+    // SEGGER_RTT_printf(0, "\r\n\n");
+    // for(uint16_t i=0; i<11; i++)
+    // {
+    //     SEGGER_RTT_printf(0, "%02x ", data[i]);
+    // }
+    // SEGGER_RTT_printf(0, "\r\n");
     //工作模式
     if(data[0] < 5){ //
         now_sys_info.work_mode = data[0]; 
@@ -122,8 +122,8 @@ static void sys_info_parse(const unsigned char *data)
     memcpy(now_sys_info.id, &data[18], 5);
 
     // SEGGER_RTT_printf(0,"mode:%d\r\n",now_sys_info.work_mode);
-    SEGGER_RTT_printf(0,"fac_status:%d\r\n",now_sys_info.flag_bits.fac_status);
-    SEGGER_RTT_printf(0,"ota:%d factory:%d\r\n",now_sys_info.ota_progress,now_sys_info.factory_progress);
+    // SEGGER_RTT_printf(0,"fac_status:%d\r\n",now_sys_info.flag_bits.fac_status);
+    // SEGGER_RTT_printf(0,"ota:%d factory:%d\r\n",now_sys_info.ota_progress,now_sys_info.factory_progress);
     // SEGGER_RTT_printf(0,"sw:%s new:%s\r\n",now_sys_info.sw_version,now_sys_info.new_version);
     // SEGGER_RTT_printf(0,"flag_bits:%X\r\n",flag_bits);
     // SEGGER_RTT_printf(0,"is_12H_format:%X\r\n",now_sys_info.flag_bits.is_12H_format);
@@ -218,13 +218,13 @@ static void state_info_parse(const unsigned char *data)
 static void alarm_info_parse(const unsigned char *data)
 {
     // 假设闹钟信息帧数据的起始索引从 0 开始
-    // SEGGER_RTT_printf(0, "\r\n");
-    // // 打印原始数据
-    // for(uint16_t i = 0; i < 14; i++)
-    // {
-    //     SEGGER_RTT_printf(0, "%02x ", data[i]);
-    // }
-    // SEGGER_RTT_printf(0, "\r\n");
+    SEGGER_RTT_printf(0, "\r\n");
+    // 打印原始数据
+    for(uint16_t i = 0; i < 14; i++)
+    {
+        SEGGER_RTT_printf(0, "%02x ", data[i]);
+    }
+    SEGGER_RTT_printf(0, "\r\n");
     
     memset(&now_alarm_info, 0, sizeof(alarm_info_frame_t));
     // 1. 闹钟数 (1B)
@@ -274,17 +274,17 @@ static void alarm_info_parse(const unsigned char *data)
     now_alarm_info.duration_or_count = data[12] | ((uint16_t)data[13] << 8);
 
     // 可选：打印解析结果进行验证 (请根据您的环境启用)
-    // SEGGER_RTT_printf(0, "Alarm Count: %d\r\n", now_alarm_info.alarm_count);
-    // SEGGER_RTT_printf(0, "Time (BCD): %02X:%02X:%02X\r\n", 
-    //                   now_alarm_info.hour_bcd, now_alarm_info.minute_bcd, now_alarm_info.second_bcd);
-    // SEGGER_RTT_printf(0, "Countdown: %u s\r\n", now_alarm_info.ringing_countdown);
-    // SEGGER_RTT_printf(0, "Volume: %d\r\n", now_alarm_info.volume_level);
-    // SEGGER_RTT_printf(0, "Mode: %d, Storage: %d, Folder: %d\r\n", 
-    //                   now_alarm_info.settings.alarm_mode, 
-    //                   now_alarm_info.settings.storage_location, 
-    //                   now_alarm_info.settings.ringtone_folder);
-    // SEGGER_RTT_printf(0, "Ringtone ID: %d, Dur/Count: %d\r\n", 
-    //                   now_alarm_info.ringtone_id, now_alarm_info.duration_or_count);
+    SEGGER_RTT_printf(0, "Alarm Count: %d\r\n", now_alarm_info.alarm_count);
+    SEGGER_RTT_printf(0, "Time (BCD): %02X:%02X:%02X\r\n", 
+                      now_alarm_info.hour_bcd, now_alarm_info.minute_bcd, now_alarm_info.second_bcd);
+    SEGGER_RTT_printf(0, "Countdown: %u s\r\n", now_alarm_info.ringing_countdown);
+    SEGGER_RTT_printf(0, "Volume: %d\r\n", now_alarm_info.volume_level);
+    SEGGER_RTT_printf(0, "Mode: %d, Storage: %d, Folder: %d\r\n", 
+                      now_alarm_info.settings.alarm_mode, 
+                      now_alarm_info.settings.storage_location, 
+                      now_alarm_info.settings.ringtone_folder);
+    SEGGER_RTT_printf(0, "Ringtone ID: %d, Dur/Count: %d\r\n", 
+                      now_alarm_info.ringtone_id, now_alarm_info.duration_or_count);
 }
 
 void user_gnss_uart_rx_process(const unsigned char *data, unsigned int len)

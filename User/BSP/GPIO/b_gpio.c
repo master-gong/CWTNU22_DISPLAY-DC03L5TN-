@@ -1,4 +1,5 @@
 #include "b_gpio.h"
+#include "gd32e23x_timer.h"
 
 
 typedef  struct{
@@ -13,7 +14,9 @@ typedef  struct{
 #define DOWN_FILTER_COUNT  (50/10)     //按下滤波计数
 #define UP_FILTER_COUNT    (150/10)     //抬起滤波计数
 
-static _button_check_st  KEY_INFO;
+static _button_check_st  KEY_INFO1, KEY_INFO2;
+
+static uint16_t s_backlight_period = 0U;
 
 
 //按键滤波计数
@@ -64,15 +67,25 @@ static void m_util_input_check(_button_check_st* checkInfo, uint8_t inValue)
 //按键处理
 void b_key_process(void)
 {
-    m_util_input_check(&KEY_INFO, BUTTON_VALUE);
+    m_util_input_check(&KEY_INFO1, BUTTON1_VALUE);
+    m_util_input_check(&KEY_INFO2, BUTTON2_VALUE);
 }
 
 //获取按键状态
-uint8_t b_get_key_value(void)
+uint8_t b_get_key1_value(void)
 {
-    uint8_t ret = KEY_INFO.value;
+    uint8_t ret = KEY_INFO1.value;
     if(ret != 0){
-        KEY_INFO.value = 0;
+        KEY_INFO1.value = 0;
+    }
+    return ret;
+}
+
+uint8_t b_get_key2_value(void)
+{
+    uint8_t ret = KEY_INFO2.value;
+    if(ret != 0){
+        KEY_INFO2.value = 0;
     }
     return ret;
 }
@@ -118,18 +131,89 @@ uint8_t b_get_key_value(void)
 //背光控制引脚初始化 
 void backlight_control_init(void)
 {
-   rcu_periph_clock_enable(RCU_GPIOB);
-   gpio_mode_set(BACKLIGHT_CTL_GPIO_PORT, GPIO_MODE_OUTPUT, GPIO_PUPD_NONE, BACKLIGHT_CTL_GPIO_PIN);
-   gpio_output_options_set(BACKLIGHT_CTL_GPIO_PORT, GPIO_OTYPE_PP, GPIO_OSPEED_50MHZ, BACKLIGHT_CTL_GPIO_PIN);
-   BACKLIGHT_CTL_OFF;
+   uint32_t timer_clock;
+   uint32_t prescaler;
+   uint32_t period;
+   timer_parameter_struct timer_initpara;
+   timer_oc_parameter_struct ocpara;
 
+   rcu_periph_clock_enable(RCU_GPIOB);
+   rcu_periph_clock_enable(RCU_TIMER2);
+
+   gpio_mode_set(BACKLIGHT_CTL_GPIO_PORT, GPIO_MODE_AF, GPIO_PUPD_NONE, BACKLIGHT_CTL_GPIO_PIN);
+   gpio_output_options_set(BACKLIGHT_CTL_GPIO_PORT, GPIO_OTYPE_PP, GPIO_OSPEED_50MHZ, BACKLIGHT_CTL_GPIO_PIN);
+   gpio_af_set(BACKLIGHT_CTL_GPIO_PORT, GPIO_AF_1, BACKLIGHT_CTL_GPIO_PIN);
+
+   timer_deinit(BACKLIGHT_PWM_TIMER);
+
+   timer_clock = rcu_clock_freq_get(CK_APB1);
+   if (0U == timer_clock) {
+       timer_clock = SystemCoreClock;
+   }
+
+   period = 1000U - 1U;
+   prescaler = (timer_clock / (BACKLIGHT_PWM_FREQ_HZ * (period + 1U)));
+   if (prescaler == 0U) {
+       prescaler = 1U;
+   }
+   prescaler -= 1U;
+
+   timer_struct_para_init(&timer_initpara);
+   timer_initpara.prescaler         = (uint16_t)prescaler;
+   timer_initpara.alignedmode       = TIMER_COUNTER_EDGE;
+   timer_initpara.counterdirection  = TIMER_COUNTER_UP;
+   timer_initpara.period            = period;
+   timer_initpara.clockdivision     = TIMER_CKDIV_DIV1;
+   timer_initpara.repetitioncounter = 0U;
+   timer_init(BACKLIGHT_PWM_TIMER, &timer_initpara);
+   timer_auto_reload_shadow_enable(BACKLIGHT_PWM_TIMER);
+
+   timer_channel_output_struct_para_init(&ocpara);
+   ocpara.outputstate  = TIMER_CCX_ENABLE;
+   ocpara.outputnstate = TIMER_CCXN_DISABLE;
+   ocpara.ocpolarity   = TIMER_OC_POLARITY_HIGH;
+   ocpara.ocnpolarity  = TIMER_OCN_POLARITY_HIGH;
+   ocpara.ocidlestate  = TIMER_OC_IDLE_STATE_LOW;
+   ocpara.ocnidlestate = TIMER_OCN_IDLE_STATE_LOW;
+   timer_channel_output_config(BACKLIGHT_PWM_TIMER, BACKLIGHT_PWM_CHANNEL, &ocpara);
+   timer_channel_output_mode_config(BACKLIGHT_PWM_TIMER, BACKLIGHT_PWM_CHANNEL, TIMER_OC_MODE_PWM0);
+   timer_channel_output_shadow_config(BACKLIGHT_PWM_TIMER, BACKLIGHT_PWM_CHANNEL, TIMER_OC_SHADOW_ENABLE);
+
+   s_backlight_period = (uint16_t)period;
+   backlight_set_percent(0U);
+
+   timer_enable(BACKLIGHT_PWM_TIMER);
+
+}
+
+void backlight_set_percent(uint8_t percent)
+{
+    uint32_t pulse;
+    uint32_t period;
+
+    if (percent > 100U) {
+        percent = 100U;
+    }
+
+    if (0U == s_backlight_period) {
+        s_backlight_period = 1000U - 1U;
+    }
+
+    period = s_backlight_period;
+    pulse = ((period + 1U) * percent) / 100U;
+    if (pulse > period) {
+        pulse = period;
+    }
+
+    timer_channel_output_pulse_value_config(BACKLIGHT_PWM_TIMER, BACKLIGHT_PWM_CHANNEL, pulse);
 }
 
 void b_gpio_init(void)
 {
     //按键
-    rcu_periph_clock_enable(RCU_GPIOF);
-    gpio_mode_set(BUTTON_GPIO_PORT, GPIO_MODE_INPUT, GPIO_PUPD_PULLUP, BUTTON_PIN);
+    rcu_periph_clock_enable(RCU_GPIOA);
+    gpio_mode_set(BUTTON1_GPIO_PORT, GPIO_MODE_INPUT, GPIO_PUPD_PULLUP, BUTTON1_PIN);
+    gpio_mode_set(BUTTON2_GPIO_PORT, GPIO_MODE_INPUT, GPIO_PUPD_PULLUP, BUTTON2_PIN);
     
 
 

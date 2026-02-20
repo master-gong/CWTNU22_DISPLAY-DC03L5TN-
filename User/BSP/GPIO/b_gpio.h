@@ -6,18 +6,20 @@
 
 
 
-//测试管脚
+//背光PWM( TIMER2_CH3 -> PB1 )
 #define BACKLIGHT_CTL_GPIO_PORT       GPIOB
 #define BACKLIGHT_CTL_GPIO_PIN        GPIO_PIN_1
-// 测试管脚操作宏
-#define BACKLIGHT_CTL_ON      gpio_bit_set(BACKLIGHT_CTL_GPIO_PORT, BACKLIGHT_CTL_GPIO_PIN)
-#define BACKLIGHT_CTL_OFF     gpio_bit_reset(BACKLIGHT_CTL_GPIO_PORT, BACKLIGHT_CTL_GPIO_PIN)
+#define BACKLIGHT_PWM_TIMER           TIMER2
+#define BACKLIGHT_PWM_CHANNEL         TIMER_CH_3
+#define BACKLIGHT_PWM_FREQ_HZ         10000U
 
+#define BUTTON1_PIN   GPIO_PIN_0  // PA0
+#define BUTTON1_GPIO_PORT  GPIOA
+#define BUTTON1_VALUE   gpio_input_bit_get(BUTTON1_GPIO_PORT, BUTTON1_PIN)
 
-#define BUTTON_PIN   GPIO_PIN_0  // PF0
-#define BUTTON_GPIO_PORT  GPIOF
-#define BUTTON_VALUE   gpio_input_bit_get(BUTTON_GPIO_PORT, BUTTON_PIN)
-
+#define BUTTON2_PIN   GPIO_PIN_1  // PA1
+#define BUTTON2_GPIO_PORT  GPIOA
+#define BUTTON2_VALUE   gpio_input_bit_get(BUTTON2_GPIO_PORT, BUTTON2_PIN)
 
 // // 端口与引脚定义
 // #define DISP_GPIO_PORT      GPIOA
@@ -49,5 +51,6 @@
 extern void b_gpio_init(void);
 
 extern void backlight_control_init(void);
+extern void backlight_set_percent(uint8_t percent);
 
 #endif /*  */

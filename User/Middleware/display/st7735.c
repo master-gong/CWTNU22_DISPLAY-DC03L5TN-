@@ -5,8 +5,8 @@
 #define LCD_WIDTH   160
 #define LCD_HEIGHT  128
 
-#define X_OFFSET 1
-#define Y_OFFSET 2
+#define X_OFFSET 0
+#define Y_OFFSET 0
 
 
 static void LCD_SPI_Init(void)
@@ -107,6 +107,28 @@ static void LCD_Reset(void)
 //    LCD_RES_HIGH();
 //}
 
+// void ST7735_Init(void)
+// {
+//     // LCD_GPIO_Init();
+//     LCD_SPI_Init();
+
+//     LCD_Reset();
+
+//     LCD_WriteCommand(0x11); // Sleep out
+//     delay_1ms(120);
+
+//     LCD_WriteCommand(0x36); 
+//     LCD_WriteData(0x60); // 横屏设置，部分屏幕可能需要0xA0，可尝试
+
+//     LCD_WriteCommand(0x3A); 
+//     LCD_WriteData(0x05); // 16位色
+
+//     LCD_WriteCommand(0x29); // Display ON
+//     delay_1ms(100);
+
+
+// }
+
 void ST7735_Init(void)
 {
     // LCD_GPIO_Init();
@@ -114,21 +136,126 @@ void ST7735_Init(void)
 
     LCD_Reset();
 
+    delay_1ms(120);
+
     LCD_WriteCommand(0x11); // Sleep out
     delay_1ms(120);
 
-    LCD_WriteCommand(0x36); 
-    LCD_WriteData(0x60); // 横屏设置，部分屏幕可能需要0xA0，可尝试
+    LCD_WriteCommand(0xF0);
+    LCD_WriteData(0x11);
 
-    LCD_WriteCommand(0x3A); 
-    LCD_WriteData(0x05); // 16位色
+    LCD_WriteCommand(0xD6);
+    LCD_WriteData(0xCB);
 
-    LCD_WriteCommand(0x29); // Display ON
+    LCD_WriteCommand(0xB1);
+    LCD_WriteData(0x01);
+    LCD_WriteData(0x04);
+    LCD_WriteData(0x01);
+
+    LCD_WriteCommand(0xB2);
+    LCD_WriteData(0x05);
+    LCD_WriteData(0x3C);
+    LCD_WriteData(0x3C);
+
+    LCD_WriteCommand(0xB3);
+    LCD_WriteData(0x05);
+    LCD_WriteData(0x3C);
+    LCD_WriteData(0x3C);
+    LCD_WriteData(0x05);
+    LCD_WriteData(0x3C);
+    LCD_WriteData(0x3C);
+
+    LCD_WriteCommand(0xB4); // Dot inversion
+    LCD_WriteData(0x03);
+    LCD_WriteData(0x02);
+
+    LCD_WriteCommand(0xC0);
+    LCD_WriteData(0x64);
+    LCD_WriteData(0x04);
+    LCD_WriteData(0x84);
+
+    LCD_WriteCommand(0xC1);
+    LCD_WriteData(0xC4);
+
+    LCD_WriteCommand(0xC2);
+    LCD_WriteData(0x0D);
+    LCD_WriteData(0x00);
+
+    LCD_WriteCommand(0xC3);
+    LCD_WriteData(0x8D);
+    LCD_WriteData(0x2A);
+
+    LCD_WriteCommand(0xC4);
+    LCD_WriteData(0x8D);
+    LCD_WriteData(0xEE);
+
+    LCD_WriteCommand(0xC5);
+    LCD_WriteData(0x01);
+
+    LCD_WriteCommand(0xE0);
+    LCD_WriteData(0x08);
+    LCD_WriteData(0x19);
+    LCD_WriteData(0x1B);
+    LCD_WriteData(0x1E);
+    LCD_WriteData(0x3F);
+    LCD_WriteData(0x38);
+    LCD_WriteData(0x30);
+    LCD_WriteData(0x32);
+    LCD_WriteData(0x2E);
+    LCD_WriteData(0x29);
+    LCD_WriteData(0x30);
+    LCD_WriteData(0x38);
+    LCD_WriteData(0x00);
+    LCD_WriteData(0x09);
+    LCD_WriteData(0x00);
+    LCD_WriteData(0x10);
+
+    LCD_WriteCommand(0xE1);
+    LCD_WriteData(0x07);
+    LCD_WriteData(0x16);
+    LCD_WriteData(0x13);
+    LCD_WriteData(0x14);
+    LCD_WriteData(0x36);
+    LCD_WriteData(0x2F);
+    LCD_WriteData(0x29);
+    LCD_WriteData(0x2A);
+    LCD_WriteData(0x2A);
+    LCD_WriteData(0x28);
+    LCD_WriteData(0x2F);
+    LCD_WriteData(0x3D);
+    LCD_WriteData(0x00);
+    LCD_WriteData(0x04);
+    LCD_WriteData(0x02);
+    LCD_WriteData(0x10);
+
+    LCD_WriteCommand(0x2A);
+    LCD_WriteData(0x00);
+    LCD_WriteData(0x00);
+    LCD_WriteData(0x00);
+    LCD_WriteData(0x7F);
+
+    LCD_WriteCommand(0x2B);
+    LCD_WriteData(0x00);
+    LCD_WriteData(0x00);
+    LCD_WriteData(0x00);
+    LCD_WriteData(0x9F);
+
+    LCD_WriteCommand(0x35);
+    LCD_WriteData(0x00);
+
+    LCD_WriteCommand(0x3A); // 65k mode
+    LCD_WriteData(0x05);
+
+    LCD_WriteCommand(0x36);
+    LCD_WriteData(0x60); //横屏 + BGR，修正颜色顺序
+
+    LCD_WriteCommand(0x21); // Display inversion off
+
+    LCD_WriteCommand(0x29); // Display on
+
+    LCD_WriteCommand(0x2C);
+
     delay_1ms(100);
-
-    
-
-
 }
 
 void ST7735_SetAddress(uint8_t x1, uint8_t y1, uint8_t x2, uint8_t y2)

@@ -121,6 +121,8 @@ static void sys_info_parse(const unsigned char *data)
     now_sys_info.language = data[17]; // 语言信息在第18个字节
     memcpy(now_sys_info.id, &data[18], 5);
 
+    now_sys_info.rtc_type = data[23]; // RTC类型在第24个字节
+
     // SEGGER_RTT_printf(0,"mode:%d\r\n",now_sys_info.work_mode);
     // SEGGER_RTT_printf(0,"fac_status:%d\r\n",now_sys_info.flag_bits.fac_status);
     // SEGGER_RTT_printf(0,"ota:%d factory:%d\r\n",now_sys_info.ota_progress,now_sys_info.factory_progress);
@@ -128,6 +130,7 @@ static void sys_info_parse(const unsigned char *data)
     // SEGGER_RTT_printf(0,"flag_bits:%X\r\n",flag_bits);
     // SEGGER_RTT_printf(0,"is_12H_format:%X\r\n",now_sys_info.flag_bits.is_12H_format);
     // SEGGER_RTT_printf(0,"language:%X\r\n",now_sys_info.language);
+    // SEGGER_RTT_printf(0,"rtc_type:%X\r\n",now_sys_info.rtc_type);
 }
 
 // 状态信息帧解析函数

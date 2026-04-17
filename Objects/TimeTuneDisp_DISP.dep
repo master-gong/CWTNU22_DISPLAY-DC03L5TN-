@@ -1,880 +1,880 @@
 Dependencies for Project 'TimeTuneDisp', Target 'DISP': (DO NOT MODIFY !)
 CompilerVersion: 6230000::V6.23::ARMCLANG
-F (.\User\main.c)(0x6997C477)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/main.o -MMD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+F (.\User\main.c)(0x69E0EB86)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/main.o -MMD)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-I (User\BSP\CLOCK\b_clock.h)(0x686E80F7)
-I (User\BSP\GPIO\b_gpio.h)(0x6997C0A0)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (User\BSP\TIMER\b_timer.h)(0x686E73B0)
-I (User\Middleware\display\st7735.h)(0x69297D30)
-I (User\Middleware\Util\m_util.h)(0x691B4678)
-I (User\BSP\USART\b_uart_all.h)(0x691B1C05)
-I (User\Middleware\display\lcd_ui.h)(0x692DAE97)
-I (User\Middleware\gnss\gnss_data.h)(0x692D593D)
-I (User\App\display\display.h)(0x692EF8E6)
-I (User\Middleware\logCache\SEGGER_RTT.h)(0x687CDE2F)
-I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x687E2CBF)
-I (User\Middleware\eeprom\param_store.h)(0x69301A37)
-F (.\User\gd32e23x_it.c)(0x69207BE8)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_it.o -MMD)
-I (User\gd32e23x_it.h)(0x6895721C)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+I (User\BSP\CLOCK\b_clock.h)(0x69A1316B)
+I (User\BSP\GPIO\b_gpio.h)(0x69A1316B)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (User\BSP\TIMER\b_timer.h)(0x69A1316B)
+I (User\Middleware\display\st7735.h)(0x69A1316B)
+I (User\Middleware\Util\m_util.h)(0x69A1316B)
+I (User\BSP\USART\b_uart_all.h)(0x69A1316B)
+I (User\Middleware\display\lcd_ui.h)(0x69A1316B)
+I (User\Middleware\gnss\gnss_data.h)(0x69E0EAA0)
+I (User\App\display\display.h)(0x69A1316B)
+I (User\Middleware\logCache\SEGGER_RTT.h)(0x69A1316B)
+I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x69A1316B)
+I (User\Middleware\eeprom\param_store.h)(0x69A1316B)
+F (.\User\gd32e23x_it.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_it.o -MMD)
+I (User\gd32e23x_it.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (User\Middleware\logCache\SEGGER_RTT.h)(0x687CDE2F)
-I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x687E2CBF)
-F (.\User\App\display\display.c)(0x6997C0A0)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/display.o -MMD)
-I (User\App\display\display.h)(0x692EF8E6)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (User\Middleware\logCache\SEGGER_RTT.h)(0x69A1316B)
+I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x69A1316B)
+F (.\User\App\display\display.c)(0x69E0EE9A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/display.o -MMD)
+I (User\App\display\display.h)(0x69A1316B)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-I (User\Middleware\display\lcd_ui.h)(0x692DAE97)
-I (User\Middleware\display\st7735.h)(0x69297D30)
-I (User\BSP\GPIO\b_gpio.h)(0x6997C0A0)
-I (User\Middleware\gnss\gnss_data.h)(0x692D593D)
-I (User\Middleware\logCache\SEGGER_RTT.h)(0x687CDE2F)
-I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x687E2CBF)
-F (.\User\BSP\CLOCK\b_clock.c)(0x6911EDD2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/b_clock.o -MMD)
-I (User\BSP\CLOCK\b_clock.h)(0x686E80F7)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+I (User\Middleware\display\lcd_ui.h)(0x69A1316B)
+I (User\Middleware\display\st7735.h)(0x69A1316B)
+I (User\BSP\GPIO\b_gpio.h)(0x69A1316B)
+I (User\Middleware\gnss\gnss_data.h)(0x69E0EAA0)
+I (User\Middleware\logCache\SEGGER_RTT.h)(0x69A1316B)
+I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x69A1316B)
+F (.\User\BSP\CLOCK\b_clock.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/b_clock.o -MMD)
+I (User\BSP\CLOCK\b_clock.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\User\BSP\GPIO\b_gpio.c)(0x6997C253)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/b_gpio.o -MMD)
-I (User\BSP\GPIO\b_gpio.h)(0x6997C0A0)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\User\BSP\GPIO\b_gpio.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/b_gpio.o -MMD)
+I (User\BSP\GPIO\b_gpio.h)(0x69A1316B)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\User\BSP\USART\b_usart0_dma.c)(0x691C1EEE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/b_usart0_dma.o -MMD)
-I (User\BSP\USART\b_uart_all.h)(0x691B1C05)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\User\BSP\USART\b_usart0_dma.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/b_usart0_dma.o -MMD)
+I (User\BSP\USART\b_uart_all.h)(0x69A1316B)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\User\BSP\TIMER\b_timer0.c)(0x6911ED8A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/b_timer0.o -MMD)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\User\BSP\TIMER\b_timer0.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/b_timer0.o -MMD)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\systick.c)(0x691B43E0)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/systick.o -MMD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\systick.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/systick.o -MMD)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-I (systick.h)(0x691475BD)
-F (.\User\Middleware\logCache\SEGGER_RTT.c)(0x64775CB6)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/segger_rtt.o -MMD)
-I (User\Middleware\logCache\SEGGER_RTT.h)(0x687CDE2F)
-I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x687E2CBF)
-F (.\User\Middleware\logCache\SEGGER_RTT_printf.c)(0x64775CB6)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/segger_rtt_printf.o -MMD)
-I (User\Middleware\logCache\SEGGER_RTT.h)(0x687CDE2F)
-I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x687E2CBF)
-F (.\User\Middleware\display\lcd_ui.c)(0x692D5D5F)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/lcd_ui.o -MMD)
-I (User\Middleware\display\lcd_ui.h)(0x692DAE97)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+I (systick.h)(0x69A1316B)
+F (.\User\Middleware\logCache\SEGGER_RTT.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/segger_rtt.o -MMD)
+I (User\Middleware\logCache\SEGGER_RTT.h)(0x69A1316B)
+I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x69A1316B)
+F (.\User\Middleware\logCache\SEGGER_RTT_printf.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/segger_rtt_printf.o -MMD)
+I (User\Middleware\logCache\SEGGER_RTT.h)(0x69A1316B)
+I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x69A1316B)
+F (.\User\Middleware\display\lcd_ui.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/lcd_ui.o -MMD)
+I (User\Middleware\display\lcd_ui.h)(0x69A1316B)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-I (User\Middleware\display\st7735.h)(0x69297D30)
-F (.\User\Middleware\display\font.c)(0x692F0F67)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/font.o -MMD)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+I (User\Middleware\display\st7735.h)(0x69A1316B)
+F (.\User\Middleware\display\font.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/font.o -MMD)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\User\Middleware\display\st7735.c)(0x698F1C7D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/st7735.o -MMD)
-I (User\Middleware\display\st7735.h)(0x69297D30)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\User\Middleware\display\st7735.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/st7735.o -MMD)
+I (User\Middleware\display\st7735.h)(0x69A1316B)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\User\Middleware\gnss\gnss_data.c)(0x6931A096)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gnss_data.o -MMD)
-I (User\Middleware\gnss\gnss_data.h)(0x692D593D)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\User\Middleware\gnss\gnss_data.c)(0x69E0EACA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gnss_data.o -MMD)
+I (User\Middleware\gnss\gnss_data.h)(0x69E0EAA0)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-I (User\Middleware\logCache\SEGGER_RTT.h)(0x687CDE2F)
-I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x687E2CBF)
-F (.\User\Middleware\display\logo.c)(0x69298840)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/logo.o -MMD)
-I (User\main.h)(0x691D41F4)
-I (..\DISP\systick.h)(0x691475BD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+I (User\Middleware\logCache\SEGGER_RTT.h)(0x69A1316B)
+I (User\Middleware\logCache\SEGGER_RTT_Conf.h)(0x69A1316B)
+F (.\User\Middleware\display\logo.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/logo.o -MMD)
+I (User\main.h)(0x69A1316B)
+I (..\DISP\systick.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\User\Middleware\eeprom\param_store.c)(0x69301A2A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/param_store.o -MMD)
-I (User\Middleware\eeprom\param_store.h)(0x69301A37)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\User\Middleware\eeprom\param_store.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/param_store.o -MMD)
+I (User\Middleware\eeprom\param_store.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\CMSIS\GD\GD32E23x\Source\system_gd32e23x.c)(0x69144ABA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/system_gd32e23x.o -MMD)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\CMSIS\GD\GD32E23x\Source\system_gd32e23x.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/system_gd32e23x.o -MMD)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\CMSIS\GD\GD32E23x\Source\ARM\startup_gd32e23x.s)(0x6895721E)(--target=arm-arm-none-eabi -mcpu=cortex-m23 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 542" -Wa,armasm,--pd,"GD32E23x SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ./objects/startup_gd32e23x.o)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_exti.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_exti.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\CMSIS\GD\GD32E23x\Source\ARM\startup_gd32e23x.s)(0x69A1316B)(--target=arm-arm-none-eabi -mcpu=cortex-m23 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 542" -Wa,armasm,--pd,"GD32E23x SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ./objects/startup_gd32e23x.o)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_exti.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_exti.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_fwdgt.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_fwdgt.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_fwdgt.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_fwdgt.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_gpio.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_gpio.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_gpio.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_gpio.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_pmu.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_pmu.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_pmu.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_pmu.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_rcu.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_rcu.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_rcu.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_rcu.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_spi.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_spi.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_spi.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_spi.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_syscfg.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_syscfg.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_syscfg.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_syscfg.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_timer.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_timer.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_timer.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_timer.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_usart.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_usart.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_usart.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_usart.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_wwdgt.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_wwdgt.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_wwdgt.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_wwdgt.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_adc.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_adc.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_adc.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_adc.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_cmp.c)(0x6911EE1D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_cmp.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_cmp.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_cmp.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_crc.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_crc.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_crc.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_crc.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_dbg.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_dbg.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_dbg.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_dbg.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_dma.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_dma.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_dma.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_dma.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_fmc.c)(0x6895B225)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_fmc.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_fmc.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_fmc.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_i2c.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_i2c.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_i2c.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_i2c.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_misc.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_misc.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_misc.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_misc.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
-F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_rtc.c)(0x689571FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_rtc.o -MMD)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x6895721E)
-I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)
+F (.\Firmware\GD32E23x_standard_peripheral\Source\gd32e23x_rtc.c)(0x69A1316B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../DISP -I ./Firmware -I ./Firmware/GD32E23x_standard_peripheral/Include -I ./Firmware/CMSIS/GD/GD32E23x/Include -I ./User -I ./User/App -I ./User/BSP -I ./User/BSP/CLOCK -I ./User/BSP/GPIO -I ./User/BSP/TIMER -I ./User/BSP/USART -I ./User/Middleware -I ./User/Middleware/logCache -I ./User/Middleware/Util -I ./User/Middleware/display -I ./User/Middleware/gnss -I ./User/BSP/sysTime -I ./User/App/display -I ./User/Middleware/eeprom-I./RTE/_DISP-ID:/Keil_ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-ID:/Keil_ARM/Packs/GigaDevice/GD32E23x_DFP/1.0.2/Device/Include-D__UVISION_VERSION="542" -DGD32E23x -D_RTE_-o ./objects/gd32e23x_rtc.o -MMD)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rtc.h)(0x69A1316B)
+I (Firmware\CMSIS\GD\GD32E23x\Include\gd32e23x.h)(0x69A1316B)
 I (D:\Keil_ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include\core_cm23.h)(0x664BD888)
-I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x68956ED1)
-I (..\DISP\gd32e23x_libopt.h)(0x6895721C)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x6895721E)
-I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x6895721E)
+I (Firmware\CMSIS\GD\GD32E23x\Include\system_gd32e23x.h)(0x69A1316B)
+I (..\DISP\gd32e23x_libopt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_adc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_crc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dbg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_dma.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_exti.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fmc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_gpio.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_syscfg.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_i2c.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_fwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_pmu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_rcu.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_spi.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_timer.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_usart.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_wwdgt.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_misc.h)(0x69A1316B)
+I (Firmware\GD32E23x_standard_peripheral\Include\gd32e23x_cmp.h)(0x69A1316B)

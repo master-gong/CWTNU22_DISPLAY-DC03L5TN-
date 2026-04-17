@@ -929,7 +929,24 @@ static void area3_disp_refresh(const AppTheme* color)
         now_state_info.clocknet_ip[2] = 10;
         now_state_info.clocknet_ip[3] = 1;
         DisplayIPAddress(x, y,1, color);
-    } 
+    }else if(area3_disp_mode == 4){ //显示RTC类型
+         //0:无 1:BM8563 2:BL5372 3:RX8010 4:RX8025
+        x=8; y=109;
+        if(now_sys_info.rtc_type == 0){
+            LCD_ShowString8x16(x, y, "RTC: None    ", color->date_text_color, color->bg_color);
+        }else if(now_sys_info.rtc_type == 1){
+            LCD_ShowString8x16(x, y, "RTC: BM8563  ", color->date_text_color, color->bg_color);
+        }else if(now_sys_info.rtc_type == 2){
+            LCD_ShowString8x16(x, y, "RTC: BL5372  ", color->date_text_color, color->bg_color);
+        }else if(now_sys_info.rtc_type == 3){
+            LCD_ShowString8x16(x, y, "RTC: RX8010  ", color->date_text_color, color->bg_color);
+        }else if(now_sys_info.rtc_type == 4){
+            LCD_ShowString8x16(x, y, "RTC: RX8025  ", color->date_text_color, color->bg_color);
+        }else{
+            LCD_ShowString8x16(x, y, "RTC: Unknown ", color->date_text_color, color->bg_color);
+        }
+       
+    }
 }
 
 //显示刷新

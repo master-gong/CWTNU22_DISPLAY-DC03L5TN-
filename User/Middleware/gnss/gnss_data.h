@@ -55,6 +55,7 @@ typedef struct
     char     new_version[6];         // 新版本号，6字节ASCII，如"2.0.0"
     char     id[5];                  // 设备ID，5字节ASCII 如"x123"
     uint8_t  language;               // 语言 0:中文 1:繁体 2:English 3:日文
+    uint8_t  rtc_type;               //0:无 1:BM8563 2:BL5372 3:RX8010 4:RX8025
 } sys_info_frame_t;
 
 

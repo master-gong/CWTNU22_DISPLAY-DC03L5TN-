@@ -330,6 +330,7 @@ static void displa_data_handle(void)
         }
     }else if(now_sys_info.work_mode == WORK_MODE_FACTORY){//厂测模式
         area2_date_mode = 7;
+        area3_disp_mode = 4;   //显示RTC类型
     }else if(now_sys_info.work_mode == WORK_MODE_OTA){//OTA模式   
         area2_date_mode = 6;
     }else if(now_sys_info.work_mode == WORK_MODE_ABNORMAL){//异常模式   
